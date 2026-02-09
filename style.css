@@ -1,0 +1,76 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background: #f7efe5;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Canvas */
+canvas {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* Intro */
+#intro {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  cursor: pointer;
+  color: #7a1f2b;
+  z-index: 5;
+}
+
+/* Layout centrado */
+#content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+  pointer-events: none;
+}
+
+#text {
+  width: 360px;
+  color: #6b3b2a;
+  opacity: 0;
+  transition: opacity 2s ease;
+}
+
+/* Contador junto al texto */
+#counter {
+  margin-top: 18px;
+  font-weight: bold;
+}
+
+/* Corazones flotantes */
+.hearts {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 22px;
+  opacity: 0.6;
+  animation: move 18s linear infinite;
+  z-index: 4;
+}
+
+.hearts.top {
+  top: 10px;
+}
+
+.hearts.bottom {
+  bottom: 10px;
+  animation-direction: reverse;
+}
+
+@keyframes move {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}   
